@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Local database file (don’t upload your personal data)
+data/*.db
+
+# OS / editor
+.DS_Store
+.vscode/
